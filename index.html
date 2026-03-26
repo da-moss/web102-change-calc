@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Change Calculator</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="top-text">
+        <h1>Change Calculator</h1>
+        <p>Enter the price and amount paid to calculate change.</p>
+      </div>
+
+      <div class="calculator">
+        <div class="input-group">
+        <label for="amount-due">Amount due ($)</label>
+        <input id="amount-due" type="number" inputmode="decimal" min="0" placeholder="0.00" />
+        </div>
+
+        <div class="input-group">
+        <label for="amount-received">Amount paid ($)</label>
+        <input id="amount-received" type="number" inputmode="decimal" min="0" placeholder="0.00" /> 
+        </div>
+
+        <div class="input-group">
+        <button id="calculate-change" type="button">Calculate</button>
+        </div>
+
+        <div class="change-breakdown">
+          <div class="change-row"><span class="change-label">Dollars</span><p id="dollars-output">0</p></div>
+          <div class="change-row"><span class="change-label">Quarters</span><p id="quarters-output">0</p></div>
+          <div class="change-row"><span class="change-label">Dimes</span><p id="dimes-output">0</p></div>
+          <div class="change-row"><span class="change-label">Nickels</span><p id="nickels-output">0</p></div>
+          <div class="change-row"><span class="change-label">Pennies</span><p id="pennies-output">0</p></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
